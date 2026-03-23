@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.4">
+  <diagram name="第 1 页" id="3yPhut9b59waMSxTF4zK">
+    <mxGraphModel dx="1011" dy="637" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-4" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="210.24137931034488" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="语音特征提取常用工具包Librosa opensmile" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-3" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FZ3DXveFpu6cKdR7aXYH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-8" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="290" />
+            </Array>
+            <mxPoint x="190" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="语音" vertex="1">
+          <mxGeometry height="60" width="60" x="60" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-6" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="209.66666666666674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-11" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="280" />
+              <mxPoint x="460" y="280" />
+            </Array>
+            <mxPoint x="550" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="梅尔频谱图&lt;div&gt;梅尔频率倒谱系数&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="卷积层" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-10" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="FZ3DXveFpu6cKdR7aXYH-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="短时傅里叶变换" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-13" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="289.66666666666674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="视觉词袋&lt;div&gt;bag of vision words&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="随机森林" vertex="1">
+          <mxGeometry height="60" width="70" x="720" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-19" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FZ3DXveFpu6cKdR7aXYH-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="OpenSmile&lt;div&gt;语音&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-20" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FZ3DXveFpu6cKdR7aXYH-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="500" />
+              <mxPoint x="200" y="440" />
+            </Array>
+            <mxPoint x="200" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="OpenFace&lt;div&gt;视觉&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-21" edge="1" parent="1" source="FZ3DXveFpu6cKdR7aXYH-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="439.66666666666674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="类内投影&lt;div&gt;intra-genre projection&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="FZ3DXveFpu6cKdR7aXYH-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="支持向量机&lt;div&gt;方差分析&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="414" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
